@@ -1,1 +1,10 @@
 
+{
+  "name": "Manto",
+  "version": "1.0.0",
+  "level": "middle-school",
+  "language": "en",
+  "max_notes": 100,
+  "research_enabled": false,
+  "answer_style": "clear, friendly, concise"
+}
