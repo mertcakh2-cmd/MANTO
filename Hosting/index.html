@@ -1,1 +1,45 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="Manto — a curious little assistant.">
+  <title>Manto — Curious by design</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Manto home">
+        <span class="brand-mark">M</span>
+        <span>MANTO<small>CURIOUS BY DESIGN</small></span>
+      </a>
+      <span class="status"><i></i> LOCAL BRAIN ONLINE</span>
+    </header>
+
+    <section class="intro" id="intro">
+      <p class="eyebrow">YOUR LITTLE THINKING COMPANION</p>
+      <h1>Big questions.<br><span>Simple explanations.</span></h1>
+      <p class="subtitle">I'm Manto. I can help with everyday questions, school topics, maths, and ideas. Let's figure something out.</p>
+      <div class="suggestions">
+        <button class="suggestion" data-prompt="Explain photosynthesis simply">Explain photosynthesis <b>↗</b></button>
+        <button class="suggestion" data-prompt="Why does the Moon change shape?">Why does the Moon change shape? <b>↗</b></button>
+        <button class="suggestion" data-prompt="What is 144 divided by 12?">A quick maths question <b>↗</b></button>
+      </div>
+    </section>
+
+    <section class="chat" aria-label="Conversation">
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="prompt">Message Manto</label>
+        <textarea id="prompt" rows="1" maxlength="1200" placeholder="Ask Manto anything..." required></textarea>
+        <button id="send" type="submit" aria-label="Send message">↑</button>
+      </form>
+      <p class="disclaimer">Manto is a small learning project. It can make mistakes, so double-check important information.</p>
+    </section>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
