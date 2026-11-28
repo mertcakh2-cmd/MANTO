@@ -1,1 +1,10 @@
 
+{
+  "description": "Suggested public educational sources. This is an advisory list, not a security boundary.",
+  "domains": [
+    "wikipedia.org",
+    "www.britannica.com",
+    "www.nasa.gov",
+    "www.khanacademy.org"
+  ]
+}
