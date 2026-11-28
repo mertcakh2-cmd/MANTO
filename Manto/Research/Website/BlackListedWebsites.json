@@ -1,1 +1,11 @@
 
+{
+  "description": "Domains that Manto's optional research helper must not fetch.",
+  "domains": [
+    "localhost",
+    "localhost.localdomain",
+    "127.0.0.1",
+    "::1",
+    "0.0.0.0"
+  ]
+}
